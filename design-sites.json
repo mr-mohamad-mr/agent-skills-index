@@ -1,0 +1,858 @@
+[
+ {
+  "name": "Modulify",
+  "url": "https://modulify.ai",
+  "category": "components",
+  "description": "کامپوننت و سکشن ماژولار آماده؛ صفحه‌ی پریمیوم رو سریع بچین",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Landdding",
+  "url": "https://landdding.com",
+  "category": "landing",
+  "description": "لندینگ‌های مینیمال؛ چیدمان هیرو و تایپوگرافی تمیزش رو بدزد",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Modulify Templates",
+  "url": "https://modulify.ai/templates",
+  "category": "landing",
+  "description": "تمپلیت کامل لندینگ؛ ساختار سکشن‌ها و ریتم فاصله‌ها",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Motion in Design",
+  "url": "https://motionin.design",
+  "category": "motion",
+  "description": "موشن واقعی توی UI؛ ایزینگ و تایمینگ ترنزیشن‌ها رو ازش بگیر",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Iconly",
+  "url": "https://iconly.design",
+  "category": "icons",
+  "description": "ست آیکون یکدست و تمیز، جای آیکون‌های پیش‌فرض و خسته",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Font in Logo",
+  "url": "https://fontinlogo.com",
+  "category": "icons",
+  "description": "فونت لوگوی برندهای معروف؛ برای تایپوگرافی هویت بصری",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "on.design",
+  "url": "https://on.design",
+  "category": "inspiration",
+  "description": "رفرنس دیزاین منتخب؛ ترکیب‌بندی و جزئیات ریز پریمیوم",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Godly",
+  "url": "https://godly.website",
+  "category": "inspiration",
+  "description": "بهترین سایت‌های روز از نظر بصری؛ سقف کیفیت رو باهاش بسنج",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "60fps",
+  "url": "https://60fps.design",
+  "category": "motion",
+  "description": "انیمیشن نرم ۶۰ فریمی؛ میکرواینترکشن بدون لگ و پرش",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Footer Design",
+  "url": "https://footer.design",
+  "category": "components",
+  "description": "فوترهای خلاقانه؛ فوتر رو از حالت کلیشه‌ای دربیار",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Recent",
+  "url": "https://recent.design",
+  "category": "inspiration",
+  "description": "تازه‌ترین دیزاین‌های منتشرشده؛ ترند روز رو زودتر ببین",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Backgrounds Supply",
+  "url": "https://backgrounds.supply",
+  "category": "backgrounds",
+  "description": "بک‌گراند و تکسچر آماده؛ جای گرادیان‌های کلیشه‌ای AI",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Posts Design",
+  "url": "https://posts.design",
+  "category": "inspiration",
+  "description": "دیزاین پست شبکه اجتماعی؛ قاب‌بندی و تایپوگرافی محتوا",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "beui",
+  "url": "https://beui.dev",
+  "category": "components",
+  "description": "کامپوننت UI مدرن و آماده‌ی استفاده مستقیم توی پروژه",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Wonderlist",
+  "url": "https://wonderlist.design",
+  "category": "inspiration",
+  "description": "لیست منتخب منابع دیزاین؛ برای کشف ابزار و رفرنس تازه",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Mobbin",
+  "url": "https://mobbin.com",
+  "category": "inspiration",
+  "description": "فلوهای واقعی اپ‌های معروف؛ پترن UX اثبات‌شده، نه حدسی",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "sent.dm",
+  "url": "https://sent.dm",
+  "category": "inspiration",
+  "description": "رفرنس محصول پیام‌رسان با UI تمیز و مینیمال",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Logo to Use",
+  "url": "https://logotouse.com",
+  "category": "icons",
+  "description": "لوگوی برندها با کیفیت بالا برای سکشن اعتماد و مشتری‌ها",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Paper Animation",
+  "url": "https://paperanimation.ai",
+  "category": "motion",
+  "description": "انیمیشن کاغذی و دست‌ساز؛ حس ارگانیک به‌جای موشن ماشینی",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Land-book",
+  "url": "https://land-book.com",
+  "category": "landing",
+  "description": "گالری لندینگ‌های منتخب؛ هیرو و CTAهای قوی و واقعی",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Lapa Ninja",
+  "url": "https://lapa.ninja",
+  "category": "landing",
+  "description": "لندینگ واقعی دسته‌بندی‌شده بر اساس نوع محصول و صنعت",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "One Page Love",
+  "url": "https://onepagelove.com",
+  "category": "landing",
+  "description": "سایت‌های تک‌صفحه‌ای برنده؛ روایت کامل توی یک صفحه",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "SiteInspire",
+  "url": "https://siteinspire.com",
+  "category": "inspiration",
+  "description": "گالری سایت‌های مینیمال و تایپوگرافی‌محور با سلیقه‌ی خوب",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Awwwards",
+  "url": "https://awwwards.com",
+  "category": "inspiration",
+  "description": "برنده‌های دیزاین وب؛ ایده‌های جسورانه و واقعاً پریمیوم",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "SaaS Landing Page",
+  "url": "https://saaslandingpage.com",
+  "category": "landing",
+  "description": "لندینگ SaaS واقعی؛ ساختار تبدیل‌محور بدون کلیشه‌ی AI",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "LottieFiles",
+  "url": "https://lottiefiles.com",
+  "category": "motion",
+  "description": "انیمیشن Lottie آماده و سبک برای وب و اپ",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Rive",
+  "url": "https://rive.app",
+  "category": "motion",
+  "description": "انیمیشن تعاملی ریل‌تایم؛ موشن واکنش‌گرا به رفتار کاربر",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Codrops",
+  "url": "https://tympanus.net/codrops",
+  "category": "components",
+  "description": "دمو و آموزش افکت‌های خلاقانه فرانت‌اند، همراه با کد",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Lucide",
+  "url": "https://lucide.dev",
+  "category": "icons",
+  "description": "آیکون خطی تمیز و متن‌باز؛ استاندارد ثابت پروژه‌ها",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "21st.dev",
+  "url": "https://21st.dev",
+  "category": "components",
+  "description": "ترند: بزرگ‌ترین مارکت کامپوننت کامیونیتی shadcn؛ هیرو، بک‌گراند و کارت آماده نصب",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "shadcn/ui",
+  "url": "https://ui.shadcn.com",
+  "category": "components",
+  "description": "پایه همه رجیستری‌ها؛ بلوک‌های داشبورد و لاگین تمیز",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Magic UI",
+  "url": "https://magicui.design",
+  "category": "components",
+  "description": "ترند: کامپوننت انیمیشنی لندینگ، بیم و مارکی و بنتو",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Aceternity UI",
+  "url": "https://ui.aceternity.com",
+  "category": "components",
+  "description": "ترند: افکت‌های پریمیوم هیرو، اسپات‌لایت و کارت سه‌بعدی",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Cult UI",
+  "url": "https://www.cult-ui.com",
+  "category": "components",
+  "description": "ترند: کامپوننت‌های خاص و عجیب ولی با سلیقه، الگوهای AI",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "coss ui",
+  "url": "https://coss.com",
+  "category": "components",
+  "description": "ترند: جانشین Origin UI، فرم و اینپوت‌های تمیز Base UI",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Kibo UI",
+  "url": "https://www.kibo-ui.com",
+  "category": "components",
+  "description": "کامپوننت‌های سخت اپ: کانبان، گانت، ادیتور",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "ReUI",
+  "url": "https://reui.io",
+  "category": "components",
+  "description": "ترند: هزاران مثال و بلوک اپلیکیشنی shadcn",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Dice UI",
+  "url": "https://www.diceui.com",
+  "category": "components",
+  "description": "کنترل‌های داده و فرم پیشرفته",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Kokonut UI",
+  "url": "https://kokonutui.com",
+  "category": "components",
+  "description": "ترند: کامپوننت انیمیشنی مینیمال و شیک",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Animate UI",
+  "url": "https://animate-ui.com",
+  "category": "components",
+  "description": "ترند: نسخه انیمیشنی کامل کامپوننت‌های shadcn و آیکون متحرک",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "React Bits",
+  "url": "https://reactbits.dev",
+  "category": "components",
+  "description": "ترند: تکست‌افکت و بک‌گراند خلاقانه با دمو زنده",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Motion Primitives",
+  "url": "https://motion-primitives.com",
+  "category": "components",
+  "description": "بلوک‌های حرکتی کوچک و تمیز: داک، دیالوگ، تکست",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Fancy Components",
+  "url": "https://www.fancycomponents.dev",
+  "category": "components",
+  "description": "ترند: افکت‌های فانتزی و playful برای هیرو و کارت",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Skiper UI",
+  "url": "https://skiper-ui.com",
+  "category": "components",
+  "description": "ترند: کامپوننت‌های حرکتی خاص رجیستری shadcn",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Eldora UI",
+  "url": "https://www.eldoraui.site",
+  "category": "components",
+  "description": "ترند: بلوک‌های لندینگ انیمیشنی رایگان",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Tailark",
+  "url": "https://tailark.com",
+  "category": "components",
+  "description": "سکشن‌های مارکتینگ با تم‌های منسجم",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Shadcnblocks",
+  "url": "https://www.shadcnblocks.com",
+  "category": "components",
+  "description": "بزرگ‌ترین کتابخانه بلوک پریمیوم shadcn",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "UI Layouts",
+  "url": "https://www.ui-layouts.com",
+  "category": "components",
+  "description": "ترند: کامپوننت و افکت و بلوک آماده React/Tailwind",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Smooth UI",
+  "url": "https://smoothui.dev",
+  "category": "components",
+  "description": "ترند: میکرواینترکشن‌های نرم و پولیش‌شده",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "EvilCharts",
+  "url": "https://evilcharts.com",
+  "category": "components",
+  "description": "ترند: چارت‌های دست‌ساز و زیبا روی shadcn/Recharts",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "assistant-ui",
+  "url": "https://www.assistant-ui.com",
+  "category": "components",
+  "description": "ترند: پریمیتیوهای چت AI در سطح ChatGPT",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Prompt Kit",
+  "url": "https://www.prompt-kit.com",
+  "category": "components",
+  "description": "ترند: کامپوننت رابط چت و پرامپت AI",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "AI Elements",
+  "url": "https://ai-sdk.dev",
+  "category": "components",
+  "description": "ترند: کامپوننت رسمی Vercel AI SDK برای رابط ایجنت",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "mapcn",
+  "url": "https://www.mapcn.dev",
+  "category": "components",
+  "description": "ترند: کامپوننت نقشه شیک به سبک shadcn",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "shadcn.io",
+  "url": "https://www.shadcn.io",
+  "category": "components",
+  "description": "دایرکتوری و مارکت بزرگ بلوک و رجیستری shadcn",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Animata",
+  "url": "https://animata.design",
+  "category": "motion",
+  "description": "افکت‌های دست‌ساز برای اضافه کردن به دیزاین موجود",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Uiverse",
+  "url": "https://uiverse.io",
+  "category": "components",
+  "description": "هزاران المان CSS کامیونیتی: دکمه، کارت، لودر",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Refero",
+  "url": "https://refero.design",
+  "category": "inspiration",
+  "description": "ترند: اسکرین‌شات واقعی محصولات معروف، قابل جستجو با پترن",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "SaaSpo",
+  "url": "https://saaspo.com",
+  "category": "landing",
+  "description": "سکشن‌های لندینگ SaaS واقعی، دسته‌بندی‌شده",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Landingfolio",
+  "url": "https://www.landingfolio.com",
+  "category": "landing",
+  "description": "لندینگ و هیرو و کامپوننت از استارتاپ‌های واقعی",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Minimal Gallery",
+  "url": "https://minimal.gallery",
+  "category": "inspiration",
+  "description": "سایت‌های مینیمال دست‌چین از ۲۰۱۳",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "SiteSee",
+  "url": "https://sitesee.co",
+  "category": "inspiration",
+  "description": "گالری قابل فیلتر با رنگ و نوع سایت",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Ecomm.design",
+  "url": "https://ecomm.design",
+  "category": "inspiration",
+  "description": "هزاران فروشگاه آنلاین برای الگوی ای‌کامرس",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Collect UI",
+  "url": "https://collectui.com",
+  "category": "inspiration",
+  "description": "کامپوننت تکی: ساین‌آپ، پرایسینگ، ۴۰۴",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Component Gallery",
+  "url": "https://component.gallery",
+  "category": "inspiration",
+  "description": "کامپوننت‌ها گروه‌بندی‌شده بر اساس دیزاین‌سیستم",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Dark Mode Design",
+  "url": "https://www.darkmodedesign.com",
+  "category": "inspiration",
+  "description": "گالری سایت‌های دارک با کنتراست درست",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Dark Design",
+  "url": "https://dark.design",
+  "category": "inspiration",
+  "description": "شوکیس دیزاین دارک‌مود پریمیوم",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Nicelydone",
+  "url": "https://nicelydone.club",
+  "category": "inspiration",
+  "description": "ترند: UI محصول SaaS، ستینگ و داشبورد واقعی",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "SaaSFrame",
+  "url": "https://www.saasframe.io",
+  "category": "inspiration",
+  "description": "اسکرین واقعی SaaS: داشبورد، پرایسینگ، آنبوردینگ",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Page Flows",
+  "url": "https://pageflows.com",
+  "category": "inspiration",
+  "description": "ویدیوی فلوهای واقعی: آنبوردینگ و چک‌اوت",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Httpster",
+  "url": "https://httpster.net",
+  "category": "inspiration",
+  "description": "دیزاین مینیمال و تایپوگرافی‌محور",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "CSS Design Awards",
+  "url": "https://www.cssdesignawards.com",
+  "category": "inspiration",
+  "description": "سایت‌های برنده جایزه با فیلتر تکنولوژی",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "The FWA",
+  "url": "https://thefwa.com",
+  "category": "inspiration",
+  "description": "قدیمی‌ترین شوکیس تجربه‌های دیجیتال خلاقانه",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Curated",
+  "url": "https://www.curated.design",
+  "category": "inspiration",
+  "description": "ترند: سایت‌های زنده دست‌چین بر اساس صنعت و استایل",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Design Spells",
+  "url": "https://www.designspells.com",
+  "category": "inspiration",
+  "description": "ترند: میکرواینترکشن و جزئیات جادویی محصولات معروف",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Supahero",
+  "url": "https://supahero.io",
+  "category": "landing",
+  "description": "گالری تخصصی سکشن هیرو",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "CTA Gallery",
+  "url": "https://cta.gallery",
+  "category": "landing",
+  "description": "گالری تخصصی کال‌تو‌اکشن",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Navbar Gallery",
+  "url": "https://navbar.gallery",
+  "category": "landing",
+  "description": "گالری تخصصی نوبار",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "ScreensDesign",
+  "url": "https://screensdesign.com",
+  "category": "inspiration",
+  "description": "آنبوردینگ و پی‌وال اپ‌های iOS واقعی",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Interface Index",
+  "url": "https://interface-index.com",
+  "category": "inspiration",
+  "description": "ایندکس رابط‌های محصول واقعی",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Typewolf",
+  "url": "https://www.typewolf.com",
+  "category": "inspiration",
+  "description": "فونت سایت‌های واقعی و پیشنهاد جفت‌فونت با سلیقه",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Fonts In Use",
+  "url": "https://fontsinuse.com",
+  "category": "inspiration",
+  "description": "آرشیو تایپوگرافی در کار واقعی: برند، پوستر، وب",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Fontshare",
+  "url": "https://www.fontshare.com",
+  "category": "inspiration",
+  "description": "فونت‌های رایگان با شخصیت، جایگزین تکراری‌های گوگل",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Fontpair",
+  "url": "https://www.fontpair.co",
+  "category": "inspiration",
+  "description": "هزاران جفت‌فونت آماده با پیش‌نمایش",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Fontjoy",
+  "url": "https://fontjoy.com",
+  "category": "inspiration",
+  "description": "تولید جفت‌فونت با قفل کردن فونت دلخواه",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Typ.io",
+  "url": "https://typ.io",
+  "category": "inspiration",
+  "description": "فونت‌های استفاده‌شده در سایت‌های واقعی",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Future Fonts",
+  "url": "https://www.futurefonts.xyz",
+  "category": "inspiration",
+  "description": "فونت‌های ایندی و آزمایشی فاندری‌های مستقل",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Google Fonts",
+  "url": "https://fonts.google.com",
+  "category": "inspiration",
+  "description": "کتابخانه فونت رایگان با فیلتر حس و متغیر",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Phosphor Icons",
+  "url": "https://phosphoricons.com",
+  "category": "icons",
+  "description": "آیکون شش‌وزنی برای سلسله‌مراتب بصری",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Tabler Icons",
+  "url": "https://tabler.io/icons",
+  "category": "icons",
+  "description": "بزرگ‌ترین ست آیکون MIT رایگان",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Hugeicons",
+  "url": "https://hugeicons.com",
+  "category": "icons",
+  "description": "ترند: آیکون‌های مدرن با پوشش AI و کریپتو",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Iconoir",
+  "url": "https://iconoir.com",
+  "category": "icons",
+  "description": "آیکون خطی نرم و دست‌کشیده‌حس",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Heroicons",
+  "url": "https://heroicons.com",
+  "category": "icons",
+  "description": "ست رسمی Tailwind، تمیز و مینیمال",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Remix Icon",
+  "url": "https://remixicon.com",
+  "category": "icons",
+  "description": "آیکون اوت‌لاین و فیلد برای محصول",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Motion",
+  "url": "https://motion.dev",
+  "category": "motion",
+  "description": "موتور انیمیشن React، مثال‌های پولیش‌شده",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "GSAP",
+  "url": "https://gsap.com",
+  "category": "motion",
+  "description": "تایم‌لاین و اسکرول‌استوری‌تلینگ حرفه‌ای",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Anime.js",
+  "url": "https://animejs.com",
+  "category": "motion",
+  "description": "انیمیشن سبک DOM و SVG",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Spline",
+  "url": "https://spline.design",
+  "category": "motion",
+  "description": "صحنه سه‌بعدی تعاملی در مرورگر",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Jitter",
+  "url": "https://jitter.video",
+  "category": "motion",
+  "description": "موشن‌دیزاین سریع از فیگما تا خروجی",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Coolors",
+  "url": "https://coolors.co",
+  "category": "backgrounds",
+  "description": "پالت رنگ سریع و ترند",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Realtime Colors",
+  "url": "https://www.realtimecolors.com",
+  "category": "backgrounds",
+  "description": "دیدن پالت روی لندینگ واقعی به‌صورت زنده",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Shader Gradient",
+  "url": "https://www.shadergradient.co",
+  "category": "backgrounds",
+  "description": "ترند: گرادیان شیدری متحرک قابل تنظیم",
+  "trending": true,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Ray.so",
+  "url": "https://ray.so",
+  "category": "backgrounds",
+  "description": "اسکرین‌شات کد زیبا برای محتوا و لندینگ",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Dribbble",
+  "url": "https://dribbble.com",
+  "category": "inspiration",
+  "description": "جهت بصری و مودبورد از کامیونیتی دیزاین",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Behance",
+  "url": "https://www.behance.net",
+  "category": "inspiration",
+  "description": "پورتفولیو و کیس‌استادی خلاقانه",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Figma Community",
+  "url": "https://www.figma.com/community",
+  "category": "inspiration",
+  "description": "فایل و UIکیت آماده کامیونیتی",
+  "trending": false,
+  "date_added": "2026-12-24"
+ },
+ {
+  "name": "Product Hunt",
+  "url": "https://www.producthunt.com",
+  "category": "inspiration",
+  "description": "ترند: لانچ‌های جدید و دیزاین محصولات تازه",
+  "trending": true,
+  "date_added": "2026-12-24"
+ }
+]
