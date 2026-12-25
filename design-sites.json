@@ -854,5 +854,133 @@
   "description": "ترند: لانچ‌های جدید و دیزاین محصولات تازه",
   "trending": true,
   "date_added": "2026-12-24"
+ },
+ {
+  "category": "motion",
+  "date_added": "2026-12-24",
+  "description": "ترند: ۶۶ ترنزیشن UI آماده کپی، مودال و دراپ‌داون و تب با ایزینگ تمیز",
+  "name": "Transitions.dev",
+  "trending": true,
+  "url": "https://transitions.dev"
+ },
+ {
+  "category": "components",
+  "date_added": "2026-12-24",
+  "description": "ترند: ۱۵۰۰+ بلوک و کامپوننت shadcn روی Base UI، هیرو و داشبورد آماده نصب",
+  "name": "Shadcn Space",
+  "trending": true,
+  "url": "https://shadcnspace.com"
+ },
+ {
+  "category": "components",
+  "date_added": "2026-12-24",
+  "description": "ترند: پریمیتیو بدون استایل سازنده‌های Radix، پایه پیش‌فرض جدید shadcn",
+  "name": "Base UI",
+  "trending": true,
+  "url": "https://base-ui.com"
+ },
+ {
+  "category": "backgrounds",
+  "date_added": "2026-12-24",
+  "description": "ترند: ۲۵۷ پترن و گرادیان بک‌گراند Tailwind آماده کپی برای هیرو",
+  "name": "Pattern Craft",
+  "trending": true,
+  "url": "https://patterncraft.fun"
+ },
+ {
+  "category": "backgrounds",
+  "date_added": "2026-12-24",
+  "description": "ژنراتور SVG گرین و نویز و گرادیان سیال؛ بافت آنالوگ به‌جای فلت دیجیتال",
+  "name": "fffuel",
+  "trending": false,
+  "url": "https://fffuel.co"
+ },
+ {
+  "category": "icons",
+  "date_added": "2026-12-24",
+  "description": "ترند: ۶۸۶ لوگوی SVG برند با نسخه لایت/دارک و رجیستری shadcn",
+  "name": "SVGL",
+  "trending": true,
+  "url": "https://svgl.app"
+ },
+ {
+  "category": "icons",
+  "date_added": "2026-12-24",
+  "description": "۳۰۰ هزار آیکون از همه ست‌ها با یک API؛ هر آیکونی خواستی همین‌جاست",
+  "name": "Iconify",
+  "trending": false,
+  "url": "https://iconify.design"
+ },
+ {
+  "category": "components",
+  "date_added": "2026-12-24",
+  "description": "کامپوننت Tailwind HTML آماده کپی، دارک‌مود و RTL و اکسسیبل",
+  "name": "HyperUI",
+  "trending": false,
+  "url": "https://hyperui.dev"
+ },
+ {
+  "name": "8bitcn/ui",
+  "url": "https://8bitcn.com",
+  "category": "components",
+  "description": "ترند: کامپوننت و بلوک رترو ۸بیتی shadcn برای UI بازی و پورتفولیوی خاص",
+  "trending": true,
+  "date_added": "2026-12-25"
+ },
+ {
+  "name": "Once UI",
+  "url": "https://once-ui.com/products/once-ui-core",
+  "category": "components",
+  "description": "ترند: دیزاین‌سیستم React/Next با ۱۰۰+ کامپوننت و یک کانفیگ برند، آماده ایجنت",
+  "trending": true,
+  "date_added": "2026-12-25"
+ },
+ {
+  "name": "Pryzm",
+  "url": "https://pryzm.design",
+  "category": "backgrounds",
+  "description": "ترند: استودیو بک‌گراند گرادیان و گلس و گرین؛ خروجی زنده React و HTML",
+  "trending": true,
+  "date_added": "2026-12-25"
+ },
+ {
+  "name": "HeroUI",
+  "url": "https://heroui.com",
+  "category": "components",
+  "description": "کامپوننت React/Next تمیز روی React Aria و Tailwind؛ جایگزین پولیش‌شده shadcn",
+  "trending": false,
+  "date_added": "2026-12-25"
+ },
+ {
+  "name": "Shadcn Studio",
+  "url": "https://shadcnstudio.com",
+  "category": "components",
+  "description": "ترند: ۱۱۵۰+ بلوک و ۳۵+ تمپلیت shadcn با تم‌جنراتور و MCP؛ بخش رایگان دارد",
+  "trending": true,
+  "date_added": "2026-12-25"
+ },
+ {
+  "name": "Icônes",
+  "url": "https://icones.js.org",
+  "category": "icons",
+  "description": "جستجوی فوری صدها ست آیکون Iconify و کپی SVG یا کامپوننت React",
+  "trending": false,
+  "date_added": "2026-12-25"
+ },
+ {
+  "name": "Paper Shaders",
+  "url": "https://shaders.paper.design",
+  "category": "backgrounds",
+  "description": "ترند: شیدر WebGL آماده React؛ لیکوئید متال، گرین و گرادیان پریمیوم هیرو",
+  "trending": true,
+  "date_added": "2026-12-25"
+ },
+ {
+  "name": "Easings.net",
+  "url": "https://easings.net",
+  "category": "motion",
+  "description": "چیت‌شیت ایزینگ با پیش‌نمایش زنده؛ منحنی درست برای ورود و خروج UI",
+  "trending": false,
+  "date_added": "2026-12-25"
  }
 ]
